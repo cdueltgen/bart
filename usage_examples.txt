@@ -1,0 +1,8 @@
+Advisory API
+https://api.bart.gov/api/bsa.aspx?cmd=bsa&key=INSERT-KEY&json=y
+https://api.bart.gov/api/bsa.aspx?cmd=count&key=INSERT-KEY&json=y
+https://api.bart.gov/api/bsa.aspx?cmd=elev&key=INSERT-KEY&json=y
+https://api.bart.gov/api/bsa.aspx?cmd=help&key=INSERT-KEY&json=y
+
+
+

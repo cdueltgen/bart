@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.log
+htmlcov/
+.coverage
+dist/
+build/
+*.egg-info/
+bart.code-workspace
